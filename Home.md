@@ -1,0 +1,4 @@
+# BQ Bubble Game Wiki
+### Michelle Ehrenreich, Emily Entrup, Jacob Abell, and Madeline Dietrich
+***
+Welcome to our wiki page! The goal of our group is to use our collective abilities to convert a game from Adobe Flash Actionscript to JavaScript. BQ Bubble Blast was developed using Adobe Animate and is employed by several churches to teach kids/young adults in their congregation verses from the Bible. Unfortunately, Adobe Flash will no longer be supported by browsers by 2020, and even now the game suffers from bugs (such as refusing to move on to the next level). Thus, we are going to work on rewriting the game in the more-supported languages of HTML5, CSS, and JavaScript. 
