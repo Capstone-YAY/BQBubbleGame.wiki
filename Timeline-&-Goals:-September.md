@@ -1,5 +1,4 @@
 # September 2018
-***
 ### Goals
 1. Send email to Ruth saying we will not sell or give out the source code that we create for the project.
 2. Gather all information from Ruth, her source code for games needing updated
