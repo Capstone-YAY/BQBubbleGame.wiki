@@ -11,4 +11,4 @@
 * Emily: JQuery/drop-down menus
 ***
 ## Status
-**INCOMPLETE**
+**COMPLETE**
