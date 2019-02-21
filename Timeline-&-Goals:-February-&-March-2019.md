@@ -11,7 +11,7 @@
 * Michelle: CSS, bug testing
 * Emily: JavaScript, bug testing
 
-##Completed Features
+## Completed Features
 * Timer now works, does not pause (original did not, either)
 * Stats: Tracking wrong & right verses
 * Correct verse will not duplicate during game
